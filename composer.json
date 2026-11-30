@@ -65,7 +65,6 @@
     "conflict": {
         "contao/manager-plugin": "<2.0 || >=3.0",
         "tecnickcom/tcpdf": "< 6.5 || >= 7.0",
-        "dompdf/dompdf": ">= 3.0",
         "mpdf/mpdf": "< 8.1.1 || >= 9.0"
     },
     "autoload": {
