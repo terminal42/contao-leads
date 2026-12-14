@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+    <file datatype="php" original="explain" source-language="en">
+        <body>
+            <trans-unit id="XPL.leadsTags.0.0">
+                <source>##time##</source>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.0.1">
+                <source>Outputs the time, e.g. 10:15.</source>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.1.0">
+                <source>##date##</source>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.1.1">
+                <source>Outputs the date, e.g. 2014-09-03.</source>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.2.0">
+                <source>##datim##</source>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.2.1">
+                <source>Outputs the date and time, e.g. 2014-09-03 10:15.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+    <file datatype="php" original="explain" source-language="en" target-language="de">
+        <body>
+            <trans-unit id="XPL.leadsTags.0.0">
+                <source>##time##</source>
+                <target>##time##</target>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.0.1">
+                <source>Outputs the time, e.g. 10:15.</source>
+                <target>Gibt die aktuelle Zeit aus, bspw. 10:15.</target>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.1.0">
+                <source>##date##</source>
+                <target>##date##</target>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.1.1">
+                <source>Outputs the date, e.g. 2014-09-03.</source>
+                <target>Gibt das aktuelle Datum aus, bspw. 03.09.2014.</target>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.2.0">
+                <source>##datim##</source>
+                <target>##datim##</target>
+            </trans-unit>
+            <trans-unit id="XPL.leadsTags.2.1">
+                <source>Outputs the date and time, e.g. 2014-09-03 10:15.</source>
+                <target>Gibt das aktuelle Datum sowie die Zeit aus, bspw. 03.09.2014 10:15.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
