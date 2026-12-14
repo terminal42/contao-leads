@@ -54,7 +54,7 @@
         "contao/manager-plugin": "^2.0",
         "terminal42/contao-build-tools": "dev-main",
         "tecnickcom/tcpdf": "^6.5 || ^7.0",
-        "dompdf/dompdf": "^1.0 || ^2.0",
+        "dompdf/dompdf": "^1.0 || ^2.0 || ^3.0",
         "mpdf/mpdf": "^8.1.1"
     },
     "suggest": {
@@ -65,7 +65,7 @@
     "conflict": {
         "contao/manager-plugin": "<2.0 || >=3.0",
         "tecnickcom/tcpdf": "< 6.5 || >= 8.0",
-        "dompdf/dompdf": ">= 3.0",
+        "dompdf/dompdf": ">= 4.0",
         "mpdf/mpdf": "< 8.1.1 || >= 9.0"
     },
     "autoload": {
