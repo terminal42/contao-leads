@@ -26,11 +26,6 @@ class LeadAccessVoter extends AbstractDataContainerVoter
 
     protected function hasAccess(TokenInterface $token, CreateAction|DeleteAction|ReadAction|UpdateAction $action): bool
     {
-        // Cannot create leads through the backend
-        if ($action instanceof CreateAction) {
-            return false;
-        }
-
         // Cannot move a leads to another form
         if (
             $action instanceof UpdateAction
@@ -40,8 +35,8 @@ class LeadAccessVoter extends AbstractDataContainerVoter
             return false;
         }
 
-        $formId = (int) $action->getCurrent()['main_id'];
+        $formId = $action instanceof CreateAction ? (int) ($action->getNew()['main_id'] ?? 0) : (int) ($action->getCurrent()['main_id'] ?? 0);
 
-        return $this->accessDecisionManager->decide($token, [ContaoCorePermissions::USER_CAN_EDIT_FORM], $formId);
+        return $formId > 0 && $this->accessDecisionManager->decide($token, [ContaoCorePermissions::USER_CAN_EDIT_FORM], $formId);
     }
 }
